@@ -1,6 +1,6 @@
 # Hey, I'm Lukas 👋
 
-**Tech lead & builder** · Tech Lead @ [Harmonum](https://www.harmonum.ai/) · Lead Software Engineer @ [BitSwan](https://www.bitswan.ai/) · **Software Engineering student** @ [Masaryk University](https://www.fi.muni.cz/)  
+**Tech lead & software builder** · Tech Lead @ [Harmonum](https://www.harmonum.ai/) · Lead Software Engineer @ [BitSwan](https://www.bitswan.ai/) · **Software Engineering student** @ [Masaryk University](https://www.fi.muni.cz/)  
 Based in Brno 🇨🇿
 
 I enjoy solving problems with software and building things end-to-end — from the first idea to running in production, for companies and on my own products. I'm hands-on across the whole stack, and I care just as much about the business side — what's actually worth building, and why. I work with AI coding agents every day, so my time goes to the decisions that matter.
