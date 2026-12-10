@@ -16,6 +16,9 @@ I enjoy solving problems with software and building things end-to-end — from t
 - [DataLoam](https://www.dataloam.io/) *(own product)* — VS Code database client with AI-assisted querying
 - [Blueprint Deck Kit](https://blueprintdeck.dev/) *(own product, open source)* — agent skill that turns docs or code into an interactive presentation diagram
 
+**Research**
+- [Private LLMOps Reference Stack](https://github.com/lukasvecerka23/private-llmops-reference-stack) *(master's thesis, open source)* — reference architecture for running LLMs on your own infrastructure, benchmarked on 4× H100
+
 <details>
 <summary><b>Toolbox</b></summary>
 <br>
