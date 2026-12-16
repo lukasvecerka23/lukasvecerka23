@@ -11,20 +11,20 @@ I build software and AI systems that work in real production — from architectu
 - **Software & products** — custom development and my own products, from first design to long-term operation
 
 **Currently working on**
-- [Harmonum](https://www.harmonum.ai/) — hands-on tech lead for telco and finance clients, designing, building and running solutions from architecture to production, including a data and AI platform for a telecom operator
+- [Harmonum](https://www.harmonum.ai/) — hands-on tech lead for telco and finance clients, designing, building and running solutions from architecture to production, including a data and AI platform for a telecom operator handling 400k events per second and 4 TB of data a day
 - [BitSwan](https://www.bitswan.ai/) — platform for AI agents, automations and internal apps
 - [DataLoam](https://www.dataloam.io/) *(own product)* — VS Code database client with AI-assisted querying
 - [Blueprint Deck Kit](https://blueprintdeck.dev/) *(own product, open source)* — agent skill that turns docs or code into an interactive presentation diagram
 
 **Research**
-- [Private LLMOps Reference Stack](https://github.com/lukasvecerka23/private-llmops-reference-stack) *(master's thesis, open source)* — reference architecture for running LLMs on your own infrastructure, benchmarked on 4× H100
-- [Disinformation Detection System](https://dspace.vut.cz/items/eaeb6ed4-deb1-4a28-ab09-b387c061339a) *(bachelor's thesis, Dean's Award)* — end-to-end system for detecting disinformation in Czech online news, with fine-tuned Czech transformer models (RobeCzech, FERNET)
+- [Private LLMOps Reference Stack](https://github.com/lukasvecerka23/private-llmops-reference-stack) *(master's thesis, open source)* — reference architecture for running LLMs on your own infrastructure, serving a 229B-parameter model on 4× H100 at about 6,000 tokens/s for $0.54 per million tokens
+- [Disinformation Detection System](https://dspace.vut.cz/items/eaeb6ed4-deb1-4a28-ab09-b387c061339a) *(bachelor's thesis, Dean's Award)* — end-to-end system for detecting disinformation in Czech news, with Czech transformer models fine-tuned on 10,229 annotated articles, slightly beating the dataset's published baseline
 
 <details>
 <summary><b>Toolbox</b></summary>
 <br>
 
-TypeScript · Python · Go · C# · React · Next.js · FastAPI · Hono · .NET · PostgreSQL · ClickHouse · Kafka · PyTorch · Hugging Face Transformers · vLLM · LiteLLM · Langfuse · MCP · Docker · Kubernetes · Stripe · PostHog · Claude Code
+vLLM · LiteLLM · Langfuse · MCP · Claude Code · PyTorch · Hugging Face Transformers · Kubernetes · Docker · ArgoCD · Grafana · PostgreSQL · ClickHouse · Kafka · Python · FastAPI · C# · .NET · TypeScript · Go · React · Next.js
 
 </details>
 
