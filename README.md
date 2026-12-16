@@ -1,29 +1,30 @@
 # Hey, I'm Lukas 👋
 
-**Tech lead & software builder** · Tech Lead @ [Harmonum](https://www.harmonum.ai/) · Lead Software Engineer @ [BitSwan](https://www.bitswan.ai/) · **Software Engineering student** @ [Masaryk University](https://www.fi.muni.cz/)  
+**Lead Software & AI Engineer** · Tech Lead @ [Harmonum](https://www.harmonum.ai/) · Lead Software Engineer @ [BitSwan](https://www.bitswan.ai/) · **Software Engineering student** @ [Masaryk University](https://www.fi.muni.cz/)  
 Based in Brno 🇨🇿
 
-I enjoy solving problems with software and building things end-to-end — from the first idea to running in production, for companies and on my own products. I'm hands-on across the whole stack, and I care just as much about the business side — what's actually worth building, and why. I work with AI coding agents every day, so my time goes to the decisions that matter.
+I build software and AI systems that work in real production — from architecture to deployment and operations, for companies and in my own products. I'm hands-on across the whole stack, I lead delivery teams, and I care just as much about the business side — what's actually worth building, and why. I work with AI coding agents every day, so my time goes to the decisions that matter.
 
 **What I do**
-- **Custom software** — architecture, development, deployment and long-term operations, most recently for enterprise clients in telco and finance
-- **Building products** — from idea to launch, deciding what to build first, making the technical choices, shipping and iterating
-- **AI engineering** — LLM integrations, agent systems, self-hosted models and LLMOps
+- **AI systems & agents** — building AI agents, integrating LLMs into business systems and products, training custom models and evaluating their quality
+- **Platforms & infrastructure** — data and AI platforms, model serving and benchmarking, monitoring, in the cloud or on-prem
+- **Software & products** — custom development and my own products, from first design to long-term operation
 
 **Currently working on**
-- [Harmonum](https://www.harmonum.ai/) — enterprise software delivery in telco and finance
+- [Harmonum](https://www.harmonum.ai/) — hands-on tech lead for telco and finance clients, designing, building and running solutions from architecture to production, including a data and AI platform for a telecom operator
 - [BitSwan](https://www.bitswan.ai/) — platform for AI agents, automations and internal apps
 - [DataLoam](https://www.dataloam.io/) *(own product)* — VS Code database client with AI-assisted querying
 - [Blueprint Deck Kit](https://blueprintdeck.dev/) *(own product, open source)* — agent skill that turns docs or code into an interactive presentation diagram
 
 **Research**
 - [Private LLMOps Reference Stack](https://github.com/lukasvecerka23/private-llmops-reference-stack) *(master's thesis, open source)* — reference architecture for running LLMs on your own infrastructure, benchmarked on 4× H100
+- [Disinformation Detection System](https://dspace.vut.cz/items/eaeb6ed4-deb1-4a28-ab09-b387c061339a) *(bachelor's thesis, Dean's Award)* — end-to-end system for detecting disinformation in Czech online news, with fine-tuned Czech transformer models (RobeCzech, FERNET)
 
 <details>
 <summary><b>Toolbox</b></summary>
 <br>
 
-TypeScript · Python · Go · C# · React · Next.js · FastAPI · Hono · .NET · PostgreSQL · ClickHouse · Kafka · vLLM · MCP · Docker · Kubernetes · Stripe · PostHog · Claude Code
+TypeScript · Python · Go · C# · React · Next.js · FastAPI · Hono · .NET · PostgreSQL · ClickHouse · Kafka · PyTorch · Hugging Face Transformers · vLLM · LiteLLM · Langfuse · MCP · Docker · Kubernetes · Stripe · PostHog · Claude Code
 
 </details>
 
